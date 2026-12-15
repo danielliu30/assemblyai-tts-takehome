@@ -12,7 +12,7 @@ TEXT = ("Hola, ¿cómo estás? Hoy vamos a practicar los saludos: "
 #   "wav"   plays in any audio player          -> native endpoint below
 #   "mp3"   smallest, universal compatibility  -> OpenAI-compatible endpoint
 #   "pcm"   raw 24 kHz audio for streaming/voice agents (no file header)
-#   "mulaw"/"alaw" telephony formats, 8 kHz
+#   "mulaw"/"alaw" telephony codecs (G.711)
 FORMAT = "wav"
 
 # A Spanish voice recorded in Mexican Spanish. Alternatives: aai-malvina
